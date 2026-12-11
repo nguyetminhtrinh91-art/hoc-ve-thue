@@ -1,0 +1,5 @@
+KIỂM THỬ BẢN 1
+- Node.js kiểm tra cú pháp app.js, data.js, sw.js: PASS.
+- Kiểm tra logic với DOM giả lập: 72 ID câu hỏi duy nhất, đáp án hợp lệ, lộ trình thích ứng, ngưỡng đúng độc lập, đầu vào không cấp thành thạo, lịch ôn tăng khoảng cách, kiểm tra cuối 24 câu khác nhau: PASS.
+- Manifest JSON, biểu tượng PNG và danh sách cache: kiểm tra tệp tồn tại.
+- Kiểm tra trình duyệt thật và cài/offline: CHƯA xác nhận; Chromium của môi trường thử nghiệm chặn URL localhost bởi chính sách quản trị (ERR_BLOCKED_BY_ADMINISTRATOR). Sau khi triển khai HTTPS GitHub Pages, mở site lần đầu, kiểm tra cài ứng dụng, chuyển offline, tải lại và thử chấm câu hỏi.
